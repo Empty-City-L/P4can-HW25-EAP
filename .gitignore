@@ -1,0 +1,31 @@
+# 编译与打包产物
+source/build/
+source/dist/
+source/**/*.elf
+source/**/*.map
+
+# 根目录的成品包要跟仓库一起发布（与上游 P4can-No-Reboot 同布局），
+# 只在源码树里忽略 .bin，避免把中间镜像也提交上来。
+source/**/*.bin
+!/P4can-unlock-more-*.bin
+
+# 模拟器中间产物（保留 p4can-sim.html 供直接打开）
+source/sim/p4can-embedded.html
+
+# 工具链本地副本（体积大，自行下载）
+.toolchain/
+tools/arduino-cli
+tools/arduino-cli.exe
+
+# 备份与缓存
+*.bak
+*.pre-*.bak
+*.pre-*.bak.json
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+
+# 编辑器
+.vscode/
+.idea/

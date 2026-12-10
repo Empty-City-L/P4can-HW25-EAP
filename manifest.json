@@ -1,0 +1,30 @@
+{
+  "product": "P4can-unlock-more",
+  "base_version": "v3.29.3",
+  "fw_version": "v3.29.3-hw25",
+  "tag": "hw25",
+  "ota": {
+    "file": "P4can-unlock-more-v3.29.3-hw25-ota.bin",
+    "size": 1487328,
+    "size_human": "1.42 MB",
+    "sha256": "4c63538f307fc4137fe1b7310e9775ef81fb246a9c365a03f7e1768c45bcbe0f",
+    "app_partition_bytes": 4718592,
+    "headroom_bytes": 3231264,
+    "upload_endpoint": "POST /update",
+    "status_endpoint": "GET /api/ota/status",
+    "how": "连 P4 热点 -> 设置 -> 固件更新 -> 选此文件 -> 点两下确认"
+  },
+  "full": {
+    "file": "P4can-unlock-more-v3.29.3-hw25-full.bin",
+    "size": 33554432,
+    "sha256": "b3f455436e8b8f4222124e22034748d4c6810a30073d17e9bf854b35ee5fdd0b",
+    "how": "USB 线刷：esptool write_flash 0x0 <full.bin>，只能在电脑上做"
+  },
+  "html_sha256": "590490b94b2c1a961b7e83ea35e8c05dbddbca7fc4f37d4b2ace857f98bcf376",
+  "html_bytes": 533576,
+  "built_at": "2026-12-10T23:54:26+08:00",
+  "build_seconds": 218,
+  "fqbn": "esp32:esp32:esp32p4:ChipVariant=postv3,FlashSize=32M,PartitionScheme=app5M_fat24M_32MB,PSRAM=enabled,USBMode=hwcdc,CDCOnBoot=cdc,FlashMode=qio",
+  "partition_scheme": "app5M_fat24M_32MB",
+  "note": "OTA 只能写 app 分区；bootloader/分区表变了必须用 full 线刷"
+}
